@@ -1,1 +1,3 @@
-Welcome to the CS321 wiki!
+
+The product is a workout tracker/scheduler that will help users to create, update, and delete workouts so they can fit their workouts in their schedule, monitor progress, and serve as a convenient way to view and make changes to their workouts. The behaviors of the system include being able to create, edit, and delete workout including the ability to add them into their schedule, and see them in a to-do list format. Our elements are the calendar scheduling system itself, a clean UI, and a to-do list feature. The relationship between the elements and behaviors of our system, lead to the purpose of our product: motivate, create accountability, and help users achieve their fitness-related goals through a convenient product.
+
