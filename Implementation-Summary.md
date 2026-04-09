@@ -1,4 +1,1 @@
-**to do**
-explain the source code files you are using in your MVP implementation. A
-sentence will suffice, and you may ignore any configuration or framework-generated
-code
+We used index.html for the basic page layout, style.css for the design of the page, and fitness.js for creating the feature of adding and deleting workouts.
