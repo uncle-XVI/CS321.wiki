@@ -7,4 +7,4 @@ New Use Case better models how the user will be able to interact with the UI. As
 
 Scheduling when the plan will be put into use is also being consolidated into the same Use Case as creating a new plan, to reduce complexity.
 
-<img width="2550" height="3216" alt="revised UCD" src="https://github.com/user-attachments/assets/d097a923-853d-4094-932e-16b000b85716" />
+<img width="2550" height="3216" alt="revised UCD" src="https://github.com/user-attachments/assets/7d240a21-4d4c-4545-903e-154bd0c2978c" />
