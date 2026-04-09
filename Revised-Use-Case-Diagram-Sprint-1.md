@@ -3,9 +3,9 @@ present and explain the use case diagram changes, and
 refer to their related features or functionalities (with a link to the issue containing the
 feature).
 
-New Use Case better models how the user will be able to interact with the UI. As of right now, typed user input will be accepted in three spots: the name of the plan and the name of the exercise to add to the list. This is shown as a separate process, since it's likely it will be used elsewhere in the project.
+The updated use case covers the functionality of [adding an exercise to the gymgoer's agenda](https://github.com/uncle-XVI/CS321/issues/1). Since the goal is mainly to be an organizer, this function is one of the foundations of our vision.
 
-Scheduling when the plan will be put into use is also being consolidated into the same Use Case as creating a new plan, to reduce complexity.
+New Use Case better models how the user will be able to interact with the UI. As of right now, typed user input will be accepted in three spots: the name of the plan and the name of the exercise to add to the list. This is shown as a separate process, since it was used multiple times within this use case and is also likely to be used elsewhere in the project.
 
 Within the UI, the user can currently navigate to 3 areas:
 - An interactive form that allows the user to add a workout to their plan.
