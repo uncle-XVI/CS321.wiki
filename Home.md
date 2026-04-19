@@ -7,4 +7,4 @@ Consolidated story board:
 
 Updated StoryBoard:
 
-<img width="1841" height="900" alt="storyboard2" src="https://github.com/user-attachments/assets/5f516b14-b399-4615-86ba-5174ab0e27d1" />
+<img width="1841" height="578" alt="storyboard2" src="https://github.com/user-attachments/assets/5f516b14-b399-4615-86ba-5174ab0e27d1" />
