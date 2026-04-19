@@ -5,4 +5,6 @@ Consolidated user story: As a gymgoer, I want to be able to create workouts and 
 Consolidated story board: 
 <img width="1011" height="578" alt="image" src="https://github.com/user-attachments/assets/9fd46a33-322e-4efe-9a49-b84002b005a0" />
 
+Updated StoryBoard:
 
+<img width="1841" height="1087" alt="storyboard2" src="https://github.com/user-attachments/assets/5f516b14-b399-4615-86ba-5174ab0e27d1" />
