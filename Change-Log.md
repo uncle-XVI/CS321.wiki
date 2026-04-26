@@ -1,0 +1,1 @@
+Now the architecture comprises of the UI and our business logic and database connection which are both being handled by Firebase. Previously, we only had the UI aspect of the webapp, but currently the database connection to Firestore (Firebase's database service) has been established, but functionalities of being able to add, get and delete workouts are ongoing.
