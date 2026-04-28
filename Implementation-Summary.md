@@ -1,1 +1,1 @@
-We used index.html for the basic page layout, style.css for the design of the page, and fitness.js for creating the feature of adding and deleting workouts. 3715.jpg is the image file for the logo displayed in the top corner.
+We used index.html for the basic page layout, style.css for the design of the page, and fitness.js for creating the feature of adding and deleting workouts. logo.jpg is the image file for the logo displayed in the top corner.
