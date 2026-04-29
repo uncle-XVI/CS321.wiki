@@ -19,6 +19,7 @@ In addition to these tutorials, we also imported some functions from the Firebas
 Firebase-App:
 
 -	initializeApp()
+
 Firebase-Firestore:
 
 -	getFirestore()
