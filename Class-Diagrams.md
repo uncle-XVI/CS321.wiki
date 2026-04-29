@@ -1,0 +1,1 @@
+These are the Class Diagrams that describe the systems of the Fitness Planner.
