@@ -1,1 +1,1 @@
-For our project we are using HTML, CSS, and JavaScript to implement our software. To allow for data permanence, we are using FireBase to store user input so that individuals can return to their plans.
+For our project we are using HTML for page layout and form design, CSS for styling, and JavaScript for functionality, to implement our project. To allow for data permanence, we are using FireBase's Firestore (NoSQL database) to store user input so that individuals can return to their plans.
