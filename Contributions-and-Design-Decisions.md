@@ -12,3 +12,5 @@ Kira - Github Wiki updates (10%), Presentation (90%), individual storyboard, use
 Xavier - Additions to the software behaviors [firebase: add/remove] (70%), Github management, diagramming and story-boarding, individual requirements.
 
 Xiaoyue- Javascript, individual storyboards, user stories, use case diagrams, class diagrams, 3 sequence diagrams, Github wiki updates.
+
+Elizabeth - Github Wiki Updates, CSS Styling (90%), Editing, Individual Case Diagrams, Individual User Stories, Design Diagrams, HTML Tweaking (10% of html), UI designing (Part of it)
