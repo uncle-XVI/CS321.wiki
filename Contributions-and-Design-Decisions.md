@@ -13,4 +13,4 @@ Xavier - Firebase implementation and behaviors[add/remove] (60%), Github managem
 
 Xiaoyue- Javascript, individual storyboards, user stories, use case diagrams, class diagrams, 3 sequence diagrams, Github wiki updates.
 
-Elizabeth - Github Wiki Updates, CSS Styling (90%), Editing, Individual Case Diagrams, Individual User Stories, Design Diagrams, HTML Tweaking (10% of html), UI designing (Part of it)
+Elizabeth - Github Wiki Updates, CSS Styling (90%), Editing, Individual Case Diagrams, Individual User Stories, Design Diagrams, HTML Tweaking (10% of html)
