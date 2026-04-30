@@ -1,5 +1,5 @@
 The Sequence Diagrams of the Project.
-
+Xiayoue:
 **Switch to Workout Plan View**
 The User clicks the navigation link, triggering the ViewController to switch the active view and hide other interfaces. The ViewController then requests
 plan table for display.
@@ -12,3 +12,5 @@ The User fills out the form and submits it; FormHandler validates and collects i
 **Delete a Workout Plan**
 The User clicks the Delete button, and ViewController retrieves the target plan ID and calls the deletion method in WorkoutPlanManager. The manager removes the plan by filtering the array, after which ViewController fetches the updated dataset and re-renders the view to reflect the change.
 <img width="1566" height="1523" alt="Sequence Diagrams 3" src="https://github.com/user-attachments/assets/0a9b02e9-e599-4cfb-b124-f0e9f28e0066" />
+
+Akshita:
