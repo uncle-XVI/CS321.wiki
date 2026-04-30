@@ -7,3 +7,4 @@ The work was divided on the strengths of team members and who was comfortable do
 
 Akshita - HTML page layout (90%), CSS styling (10%), database connection and setting up Firebase (30%), individual storyboards, individual use case diagrams, individual user stories, individual design diagrams, GitHub wiki updates
 
+Kira - Github Wiki updates (10%), Presentation (90%), individual storyboard, use case diagrams, user stories, design diagrams
