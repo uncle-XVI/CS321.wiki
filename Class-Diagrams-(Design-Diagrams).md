@@ -15,3 +15,7 @@ Xavier's Class diagrams:
 <img width="666" height="870" alt="class diagram 1" src="https://github.com/user-attachments/assets/5679dfff-b657-4c6c-bb1e-17508a2a10c9" />
 <img width="644" height="871" alt="class diagram 2" src="https://github.com/user-attachments/assets/b6894abd-0e3e-4a02-998b-c0fab916e2f8" />
 <img width="609" height="813" alt="class diagram 3" src="https://github.com/user-attachments/assets/45341f9f-7a80-4619-ae04-ad6e44bd93bc" />
+
+Elizabeth's Class diagrams:
+
+<img width="3336" height="2160" alt="class1" src="https://github.com/user-attachments/assets/94a23e3e-430c-4955-b743-e7ccdad5f752" />
