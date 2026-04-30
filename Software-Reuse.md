@@ -1,7 +1,4 @@
-If you have reused code (methods, classes, components, etc.), provide details of the
-elements that have been reused and include attributions to the original author(s) [if you
-followed tutorials, stack overflow posts, etc., include links to those as well]. Also discuss if
-reuse was beneficial (why/why not)
+Code reuse was very beneficial, both in learning the basics of using our tools and in implementing our functionalities. As discussed in class, certain design patterns necessitated the need of new conventions, like the iterator interface. In our case, we needed to store, delete, and retrieve data from a database. In order to do this, we used a few firebase libraries which made retrieving references easier.
 
 In order to learn how to use Firebase's cloud storage tool: Firestore, we needed a few tutorials:
 
@@ -26,3 +23,5 @@ Firebase-Firestore:
 -	doc()
 -	deleteDoc()
 -	setDoc()
+-       getDocs()
+-       collection()
