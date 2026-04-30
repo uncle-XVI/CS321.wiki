@@ -23,5 +23,5 @@ Firebase-Firestore:
 -	doc()
 -	deleteDoc()
 -	setDoc()
--       getDocs()
--       collection()
+- getDocs()
+- collection()
