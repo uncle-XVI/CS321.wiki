@@ -1,6 +1,6 @@
 The Sequence Diagrams of the Project.
 
-Xiayoue's diagrams:
+Xiayoue's diagrams (Approved by Akshita):
 **Switch to Workout Plan View**
 The User clicks the navigation link, triggering the ViewController to switch the active view and hide other interfaces. The ViewController then requests
 plan table for display.
