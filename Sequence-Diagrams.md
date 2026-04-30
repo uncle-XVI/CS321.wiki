@@ -1,4 +1,5 @@
 The Sequence Diagrams of the Project.
+
 Xiayoue:
 **Switch to Workout Plan View**
 The User clicks the navigation link, triggering the ViewController to switch the active view and hide other interfaces. The ViewController then requests
