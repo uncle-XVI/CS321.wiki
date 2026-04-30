@@ -25,3 +25,8 @@ Firebase-Firestore:
 -	setDoc()
 - getDocs()
 - collection()
+
+For parts of CSS, we dug inspiration and help from:
+https://www.w3schools.com/Css/ - For help with Padding and gradients, as well as button customization.
+
+https://freefrontend.com/css-sidebar-menus/ - For inspiration with the CSS Design.
