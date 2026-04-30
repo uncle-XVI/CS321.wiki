@@ -5,11 +5,11 @@ member with respect to that piece.
 
 The work was divided on the strengths of team members and who was comfortable doing what part. As an effort to get all members involved in each part of the project, we all made contributions to everything, though we mainly focused on where we were more proficient.
 
-Akshita - HTML page layout (90%), CSS styling (10%), database connection, setting up Firebase, and retrieving data (30%), individual storyboards, individual use case diagrams, individual user stories, individual design diagrams, GitHub wiki updates
+Akshita - HTML page layout (90%), CSS styling (10%), database connection, setting up Firebase, and retrieving data (40%), individual storyboards, individual use case diagrams, individual user stories, individual design diagrams, GitHub wiki updates
 
 Kira - Github Wiki updates (10%), Presentation (90%), individual storyboard, use case diagrams, user stories, design diagrams
 
-Xavier - Additions to the software behaviors [firebase: add/remove] (70%), Github management, diagramming and story-boarding, individual requirements.
+Xavier - Firebase implementation and behaviors[add/remove] (60%), Github management, Github wiki updates, diagramming and story-boarding, individual requirements.
 
 Xiaoyue- Javascript, individual storyboards, user stories, use case diagrams, class diagrams, 3 sequence diagrams, Github wiki updates.
 
