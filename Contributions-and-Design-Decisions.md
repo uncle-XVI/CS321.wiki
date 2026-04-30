@@ -9,4 +9,4 @@ Akshita - HTML page layout (90%), CSS styling (10%), database connection and set
 
 Kira - Github Wiki updates (10%), Presentation (90%), individual storyboard, use case diagrams, user stories, design diagrams
 
-Xavier - Minor additions to the javascript behaviors (firebase interactions), Github management, individual requirements.
+Xavier - Minor additions to the javascript behaviors (firebase add/remove), Github management, individual requirements.
