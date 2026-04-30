@@ -1,4 +1,5 @@
 The Case Diagrams for the Project
 
-<img width="2160" height="3320" alt="cd2" src="https://github.com/user-attachments/assets/8d2d676d-e67f-4f3e-aec3-8c553bb1381d" />
-<img width="2160" height="3436" alt="cd1" src="https://github.com/user-attachments/assets/c7aba28a-6785-402e-b6a3-898f36fd38c8" />
+<img width="2160" height="3000" alt="cd2" src="https://github.com/user-attachments/assets/8d2d676d-e67f-4f3e-aec3-8c553bb1381d" />
+
+<img width="2160" height="3000" alt="cd1" src="https://github.com/user-attachments/assets/c7aba28a-6785-402e-b6a3-898f36fd38c8" />
