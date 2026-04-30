@@ -15,6 +15,6 @@ The User clicks the Delete button, and ViewController retrieves the target plan 
 <img width="1566" height="1523" alt="Sequence Diagrams 3" src="https://github.com/user-attachments/assets/0a9b02e9-e599-4cfb-b124-f0e9f28e0066" />
 
 Akshita's diagrams:
-<img width="6000" height="900" alt="28653" src="https://github.com/user-attachments/assets/8efc3960-4cb3-46a8-9562-4d6eadb82f3d" />
+<img width="8000" height="900" alt="28653" src="https://github.com/user-attachments/assets/8efc3960-4cb3-46a8-9562-4d6eadb82f3d" />
 
-<img width="6000" height="900" alt="79244" src="https://github.com/user-attachments/assets/1baf572b-3133-410e-a17c-7fa20a5f9011" />
+<img width="8000" height="900" alt="79244" src="https://github.com/user-attachments/assets/1baf572b-3133-410e-a17c-7fa20a5f9011" />
